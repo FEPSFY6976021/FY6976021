@@ -151,6 +151,8 @@
     <a href="#Scours">Scours</a>
     <a href="#Piers">Piers</a>
     <a href="#Reference">Reference</a>
+    <a href="#Natural">Natural</a>
+        
 </nav>
 
 <div class = "main-content">
@@ -165,14 +167,11 @@
 
     <h3 id="Introduction">Introduction</h3>
     <div id="Introduction_InText" class="section-text">
-        <p>Bridges have long been vital to transportation infrastructure, evolving from simple stone and timber spans into complex structures engineered to carry heavy modern loads. 
-            However, building bridges over water introduces distinct structural challenges compared to land-based bridges.
-            Submerged foundations and supporting pillars are constantly exposed to flowing water, waves, and currents, leaving them vulnerable to erosion and scour alongside everyday stresses like heavy traffic,
-            vibrations, and temperature fluctuations.</p>
+        <p>Bridges have long been vital to transportation, evolving from simple stone and timber spans into complex structures built for heavy modern loads. However, building bridges over water introduces distinct challenges compared to land-based structures. 
+            Submerged foundations and supporting pillars face constant exposure to flowing water, waves, and currents, leaving them vulnerable to erosion and scour alongside everyday stresses like heavy traffic, vibrations, and temperature fluctuations.</p>
 
-        <p>This paper examines the primary factors that impact the structural integrity of bridges over water, focusing on hydraulic erosion, load-bearing capacity, thermal expansion and contraction, 
-            mechanical resonance, and supporting pillar designs. 
-            By analysing these challenges, this study explores how engineers ensure aquatic bridges remain stable, durable, and safe throughout their lifespan.</p>
+        <p>This paper examines the primary factors affecting the structural integrity of aquatic bridges, focusing on hydraulic erosion, load-bearing capacity, thermal expansion, mechanical resonance,
+            and pillar design. By analysing these challenges, this study explores how engineers ensure water-crossing bridges remain stable, durable, and safe throughout their lifespan.</p>
     </div>
 
 <h3 id="Scours">Scours</h3>
@@ -242,6 +241,22 @@
         They are shaped like a ship's bow so that they cut through water effectively, giving them good scour resistance performance.
         However, due to the depth of the water they are most used in, they are very complex to put into place and take a lot of time, making them very expensive. </p>
 </div>
+
+
+    
+<h3 id="Natural">Natural factors</h3>
+<div id="Natural_InText" class="section-text">    
+    <p>Building a bridge over water also involves natural challenges that are more unpredictable, meaning engineers must prepare their designs to face them. One major factor is the climate and temperature of the location where the bridge is built.
+        Reinforced concrete is a material that expands when heated and contracts when cooled. If not accounted for, this can cause severe structural cracks in the foundations and joints of the piers and bridge,
+        which can lead to failure under pressure. A real example of this occurred in China in 2022, when a bridge buckled and collapsed during a heatwave due to the material expanding. Engineers combat this by using methods like expansion joints,
+        which deliberately leave gaps to allow for expansion.</p>
+    
+    <p>Another naturally occurring effect engineers must be mindful of is mechanical resonance. This happens when an external force, such as wind, pushes the bridge in a steady rhythm, 
+        causing it to sway increasingly. This is a larger issue for bridges over wide bodies of water, as longer coastal bridges flex more easily and the unobstructed, steady winds create
+        stronger gusts.An example of this was the Tacoma Narrows Bridge in Washington, USA, which collapsed due to strong, rhythmic winds. To prevent this from happening again, engineers 
+        use aerodynamic designs. These shapes break up the airflow, putting less force on the structure and reducing the sway of the bridge.</p>
+</div>
+    
     
 <h3 id="Reference">Reference</h3>
     <pre id="Reference_InText">
@@ -330,8 +345,9 @@ four four four four
     const IntroductionCount = displayWordCount("Introduction_InText");
     const ScoursCount = displayWordCount("Scours_InText");
     const PiersCount = displayWordCount("Piers_InText");
+    const NaturalCount = displayWordCount("Natural_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + ScoursCount + AbstractCount + PiersCount;
+    const totalWordCount = IntroductionCount + ScoursCount + AbstractCount + PiersCount + NaturalCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
