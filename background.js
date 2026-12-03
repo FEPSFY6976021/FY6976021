@@ -69,10 +69,16 @@ html, body {
     background-image: url("");
 }
 
-/* Keep all existing website content above backgrounds */
-body > *:not(.background-layer) {
+.site-header,
+.main-content,
+#last-updated,
+body > button {
     position: relative;
     z-index: 1;
+}
+
+nav {
+    z-index: 1000;
 }
 
 /* Remove the existing white header background */
