@@ -1,15 +1,21 @@
+
 document.addEventListener("DOMContentLoaded", function () {
 
+    // Your existing website sections
     const sections = [
-        "abstract",
-        "introduction",
-        "scours",
-        "piers",
-        "environment",
-        "reference"
+        "Abstract",
+        "Introduction",
+        "Scours",
+        "Piers",
+        "Natural",
+        "Reference"
     ];
 
-    // Create background layers automatically
+    // Give the existing header a class
+    const header = document.querySelector("body > div");
+    if (header) header.classList.add("site-header");
+
+    // Create background layers
     sections.forEach(section => {
         const layer = document.createElement("div");
 
@@ -19,46 +25,33 @@ document.addEventListener("DOMContentLoaded", function () {
         document.body.prepend(layer);
     });
 
-    const headings = Array.from(document.querySelectorAll("h1, h2, h3"));
-
-    const sectionHeadings = {
-        "abstract": "abstract",
-        "introduction": "introduction",
-        "scours": "scours",
-        "bridge structural piers": "piers",
-        "enviromental factors": "environment",
-        "environmental factors": "environment",
-        "reference": "reference"
-    };
-
-    const headingSections = headings
-        .map(heading => ({
-            element: heading,
-            section: sectionHeadings[
-                heading.textContent.trim().toLowerCase()
-            ]
-        }))
-        .filter(item => item.section);
+    // Find your existing section headings using their actual HTML IDs
+    const headings = sections.map(id =>
+        document.getElementById(id)
+    ).filter(Boolean);
 
     function updateBackground() {
 
-        let currentSection = "abstract";
+        let currentSection = sections[0];
 
-        headingSections.forEach(item => {
-            const position = item.element.getBoundingClientRect().top;
+        headings.forEach(heading => {
+
+            const position = heading.getBoundingClientRect().top;
 
             if (position <= window.innerHeight * 0.45) {
-                currentSection = item.section;
+                currentSection = heading.id;
             }
+
         });
 
-        document.querySelectorAll(".background-layer")
-            .forEach(layer => {
-                layer.classList.toggle(
-                    "active",
-                    layer.id === "bg-" + currentSection
-                );
-            });
+        document.querySelectorAll(".background-layer").forEach(layer => {
+
+            layer.classList.toggle(
+                "active",
+                layer.id === "bg-" + currentSection
+            );
+
+        });
     }
 
     window.addEventListener("scroll", updateBackground, {
