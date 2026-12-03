@@ -1,65 +1,96 @@
 
-document.addEventListener("DOMContentLoaded", function () {
+/* ==========================================
+   LUXURY FULL-PAGE BACKGROUND TRANSITIONS
+   ========================================== */
 
-    // Your existing website sections
-    const sections = [
-        "Abstract",
-        "Introduction",
-        "Scours",
-        "Piers",
-        "Natural",
-        "Reference"
-    ];
+/* Remove the original page background */
+html, body {
+    margin: 0;
+    min-height: 100%;
+    background: transparent !important;
+}
 
-    // Give the existing header a class
-    const header = document.querySelector("body > div");
-    if (header) header.classList.add("site-header");
+/* Background layers */
+.background-layer {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
 
-    // Create background layers
-    sections.forEach(section => {
-        const layer = document.createElement("div");
+    z-index: 0;
+    pointer-events: none;
 
-        layer.className = "background-layer";
-        layer.id = "bg-" + section;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
-        document.body.prepend(layer);
-    });
+    opacity: 0;
+    transition: opacity 1.8s ease-in-out;
+}
 
-    // Find your existing section headings using their actual HTML IDs
-    const headings = sections.map(id =>
-        document.getElementById(id)
-    ).filter(Boolean);
+/* Active background */
+.background-layer.active {
+    opacity: 1;
+}
 
-    function updateBackground() {
+/* Soft overlay for text readability */
+.background-layer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.68);
+}
 
-        let currentSection = sections[0];
+/* ==========================================
+   ADD YOUR SIX BACKGROUND IMAGES HERE
+   ========================================== */
 
-        headings.forEach(heading => {
+#bg-Abstract {
+    background-image: url("");
+}
 
-            const position = heading.getBoundingClientRect().top;
+#bg-Introduction {
+    background-image: url("");
+}
 
-            if (position <= window.innerHeight * 0.45) {
-                currentSection = heading.id;
-            }
+#bg-Scours {
+    background-image: url("");
+}
 
-        });
+#bg-Piers {
+    background-image: url("");
+}
 
-        document.querySelectorAll(".background-layer").forEach(layer => {
+#bg-Natural {
+    background-image: url("");
+}
 
-            layer.classList.toggle(
-                "active",
-                layer.id === "bg-" + currentSection
-            );
+#bg-Reference {
+    background-image: url("");
+}
 
-        });
-    }
+/* Keep all existing website content above backgrounds */
+body > *:not(.background-layer) {
+    position: relative;
+    z-index: 1;
+}
 
-    window.addEventListener("scroll", updateBackground, {
-        passive: true
-    });
+/* Remove the existing white header background */
+.site-header {
+    background: transparent !important;
+}
 
-    window.addEventListener("resize", updateBackground);
+/* Make main content transparent */
+.main-content {
+    background: transparent !important;
+}
 
-    updateBackground();
+/* Remove unwanted white content panels */
+.section-text {
+    background: transparent !important;
+}
 
-});
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
