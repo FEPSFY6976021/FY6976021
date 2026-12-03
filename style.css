@@ -1,0 +1,93 @@
+html, body {
+    margin: 0;
+    min-height: 100%;
+    background: transparent !important;
+}
+
+/* Background image layers */
+.background-layer {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: -2;
+    opacity: 0;
+    pointer-events: none;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: opacity 1.5s ease-in-out;
+}
+
+
+.background-layer.active {
+    opacity: 1;
+}
+
+
+.background-layer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.30);
+}
+
+/* IMAGE LOCATIONS - ADD YOUR IMAGES HERE */
+#bg-abstract {
+    --background-image: none;
+}
+
+#bg-introduction {
+    --background-image: none;
+}
+
+#bg-scours {
+    --background-image: none;
+}
+
+#bg-piers {
+    --background-image: none;
+}
+
+#bg-environment {
+    --background-image: none;
+}
+
+#bg-reference {
+    --background-image: none;
+}
+
+/* Apply each image */
+#bg-abstract {
+    background-image: var(--background-image);
+}
+
+#bg-introduction {
+    background-image: var(--background-image);
+}
+
+#bg-scours {
+    background-image: var(--background-image);
+}
+
+#bg-piers {
+    background-image: var(--background-image);
+}
+
+#bg-environment {
+    background-image: var(--background-image);
+}
+
+#bg-reference {
+    background-image: var(--background-image);
+}
+
+/* Make existing content backgrounds transparent */
+main, article, .container, .content {
+    background-color: transparent !important;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
