@@ -1,1 +1,42 @@
+/* Smooth flowing background across the whole page */
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #b8dcf8 0%, #e6f3fc 35%, #cbe4f8 100%);
+  min-height: 100vh;
+}
+
+/* Hero container */
+.hero-banner {
+  position: relative;
+  width: 100%;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Shows the full bridge photo and fades the bottom edge into the page */
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;              /* Prevents the top or bottom from being cut off */
+  max-height: 450px;         /* Optional: caps height on ultrawide monitors */
+  object-fit: cover;
+  object-position: top center; /* Prioritizes the top of the bridge towers if capped */
+  
+  /* Fades the bottom 35% of the image smoothly into the background */
+  -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+}
+
+/* Pulls the title up into the faded gradient zone */
+.hero-text {
+  position: relative;
+  margin-top: -75px;         /* Merges the writing with the faded lower edge */
+  padding: 0 20px 10px;
+  z-index: 2;
+}
+
+.hero-text h1 {
+  margin: 0;
+  text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8); /* Keeps dark text readable */
+}
 
