@@ -63,12 +63,6 @@
     margin-right: 50px; 
     }
 </style>
-
-
-
-
-    
-
     
 
 <style id="blue-wave-redesign">
@@ -107,37 +101,67 @@ body::after {
               padding:0 5.5% 18px; 
               text-align:center; 
               background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(225,242,253,.38)); }
+    
 .bridge-banner { display:block;
                 width:calc(100% + 11.8%); 
                 height:210px; margin:0 -5.9% 12px; object-fit:cover; object-position:center 46%; }
+    
 .site-header h1 { margin:8px 0 2px; color:var(--navy);
                  font-size:clamp(2rem,3.2vw,3.1rem); }
+    
 .site-header h2 { color:var(--navy);
                  margin:7px 0; }
 .site-header hr { border:0; border-top:1px solid var(--line); margin:16px 0; }
+    
 .site-header h2[style] { font-size:clamp(1.25rem,2vw,1.8rem); }
+    
 .nav-buttons { position:sticky;
               top:0; z-index:1000; 
               display:flex; justify-content:center; 
-              flex-wrap:wrap; gap:12px; margin:0 auto 24px; 
-              padding:12px 5%; background:rgba(207,233,250,.92); 
+              flex-wrap:wrap; gap:12px; 
+              margin:0 auto 24px; 
+              padding:12px 5%; 
+              background:rgba(207,233,250,.92); 
               backdrop-filter:blur(8px);
               border-bottom:1px solid rgba(36,91,139,.25); }
-.nav-buttons a { flex:1 1 135px; text-align:center; background:linear-gradient(180deg,#1d568b,#092f5d); color:#fff; text-decoration:none; padding:13px 12px; border-radius:10px; font-family:Georgia,serif; font-weight:bold; font-size:1.05rem; box-shadow:0 3px 8px rgba(8,43,85,.16); transition:transform .2s,background .2s; }
+    
+.nav-buttons a { flex:1 1 135px; text-align:center;
+                background:linear-gradient(180deg,#1d568b,#092f5d); 
+                color:#fff; 
+                text-decoration:none; padding:13px 12px;
+                border-radius:10px; font-family:Georgia,serif;
+                font-weight:bold; font-size:1.05rem; box-shadow:0 3px 8px rgba(8,43,85,.16);
+                transition:transform .2s,background .2s; }
+    
 .nav-buttons a:hover { background:#1769aa; transform:translateY(-2px); }
+    
 .main-content { max-width:1320px; margin:0 auto; padding:0 6.8%; }
+    
 .main-content > hr { display:none; }
-.main-content h3 { color:var(--navy); font-size:clamp(1.7rem,2.4vw,2.2rem); margin:25px 0 7px; padding-bottom:5px; border-bottom:1px solid rgba(36,91,139,.55); }
-.section-text { max-width:none; line-height:1.55; font-size:1.08rem; text-align:left; margin:8px 0 18px; color:#102f50; }
+.main-content h3 { color:var(--navy); font-size:clamp(1.7rem,2.4vw,2.2rem); margin:25px 0 7px;
+                  padding-bottom:5px; border-bottom:1px solid rgba(36,91,139,.55); }
+    
+.section-text { max-width:none; line-height:1.55; 
+               font-size:1.08rem; text-align:left;
+               margin:8px 0 18px; color:#102f50; }
+    
 .section-text p { margin:0 0 1em; }
-.paragraph-with-image { display:flex; align-items:center; gap:28px; margin:14px 0 20px; }
+    
+.paragraph-with-image { display:flex;
+                       align-items:center; 
+                       gap:28px; margin:14px 0 20px; }
 .paragraph-with-image .section-text { flex:1 1 60%; min-width:0; }
-.scour-image { width:min(36%,390px); max-width:100%; height:auto; aspect-ratio: 2.6 / 1; object-fit:cover; border-radius:10px; box-shadow:0 4px 12px rgba(8,43,85,.16); }
+    
+.scour-image { width:min(36%,390px); 
+              max-width:100%; height:auto; 
+              aspect-ratio: 2.6 / 1; object-fit:cover; 
+              border-radius:10px; box-shadow:0 4px 12px rgba(8,43,85,.16); }
+    
 #chart_div { max-width:100%; margin:10px auto 24px; }
 #Reference_InText { white-space:pre-wrap; font-family:Georgia,serif; color:#102f50; }
 #last-updated { text-align:center; margin:22px auto 8px; color:var(--navy); }
 button { border:0; border-radius:8px; background:var(--navy); color:#fff; cursor:pointer; }
-@media (max-width:760px) { body { padding-bottom:130px; } .site-header { padding-left:5%; padding-right:5%; } .bridge-banner { height:145px; } .main-content { padding:0 5%; } .paragraph-with-image { flex-direction:column; align-items:stretch; } .scour-image { width:100%; max-width:100%; aspect-ratio:16/9; } .nav-buttons { gap:8px; padding:9px 4%; } .nav-buttons a { flex:1 1 40%; font-size:.95rem; } }
+
 </style>
 
 </head>
