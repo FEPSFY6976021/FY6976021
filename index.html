@@ -91,6 +91,15 @@ body::after {
     
 .section-text p { margin:0 0 1em; }
     
+.paragraph-with-image {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;}
+
+.paragraph-with-image .section-text {
+    flex: 1;
+    min-width: 0;}
+
 .scour-image {
     width: 36%;
     max-width: 390px;
@@ -98,12 +107,8 @@ body::after {
     aspect-ratio: 2.6 / 1;
     object-fit: cover;
     border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(8,43,85,.16);
-    float: left;
-    margin: 5px 20px 15px 0;}
+    box-shadow: 0 4px 12px rgba(8,43,85,.16);}
     
-.paragraph-with-image {
-    display: flow-root;}
     
 #chart_div { max-width:100%; margin:10px auto 24px; }
 #Reference_InText { white-space:pre-wrap; font-family:Georgia,serif; color:#102f50; }
@@ -155,6 +160,8 @@ button { border:0; border-radius:8px; background:var(--navy); color:#fff; cursor
 
 <h3 id="Scours">Scours</h3>
 <div class="paragraph-with-image">
+    <img class="scour-image"
+        src="bridge_site_assets/scour-pier.png"
     <div id="Scours_InText" class="section-text">
         <p>As bridges are built to support a large sum of weight, the pillars what are the main support of the bridges must be very durable to be able to maintain its strength and withstand erosion caused by the water movement and sediment. One most common reasons 
             bridges fail is due to the scouring (Rodda N). Scouring is the removal of sediment from the river beds and banks, and it can have severely effects of bridges structural integrity (Thomas G). A recent example of a
