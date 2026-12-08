@@ -91,23 +91,11 @@ body::after {
     
 .section-text p { margin:0 0 1em; }
     
-.paragraph-with-image {
-    display: flex;
-    align-items: flex-start;
-    gap: 20px;}
+.paragraph-with-image { display:flex; align-items:center; gap:28px; margin:14px 0 20px; }
 
-.paragraph-with-image .section-text {
-    flex: 1;
-    min-width: 0;}
-
-.scour-image {
-    width: 36%;
-    max-width: 390px;
-    height: auto;
-    aspect-ratio: 2.6 / 1;
-    object-fit: cover;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(8,43,85,.16);}
+.paragraph-with-image .section-text { flex:1 1 60%; min-width:0; }
+    
+.scour-image { width:min(36%,390px); max-width:100%; height:auto; aspect-ratio: 2.6 / 1; object-fit:cover; border-radius:10px; box-shadow:0 4px 12px rgba(8,43,85,.16); }
     
     
 #chart_div { max-width:100%; margin:10px auto 24px; }
