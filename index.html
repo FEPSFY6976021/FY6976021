@@ -97,6 +97,8 @@ body::after {
     
 .scour-image { width:min(36%,390px); max-width:100%; height:auto; aspect-ratio: 2.6 / 1; object-fit:cover; border-radius:10px; box-shadow:0 4px 12px rgba(8,43,85,.16); }
     
+#crop img { position: absolute; left: 50%; top: 50%; margin: -125px 0 0 -125px; }
+#crop { width: 100px; height: 100px; display: block; overflow: hidden; position: relative; }
     
 #chart_div { max-width:100%; margin:10px auto 24px; }
 #Reference_InText { white-space:pre-wrap; font-family:Georgia,serif; color:#102f50; }
@@ -110,7 +112,9 @@ button { border:0; border-radius:8px; background:var(--navy); color:#fff; cursor
         <header class="site-header">
         <img class="bridge-banner" src="bridge_site_assets/bridge-banner.png" alt="Wide view of a bridge over water">
         <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
-            <img src="image.png">
+            <div id = "crop">
+                <img src="image.png">
+            </div>
         <h2>Student URN: 6976021</h2>
         <hr>
         <h2 style="font-family:calibri;"><b>Conference Paper: The structual problems with bridges over water</b></h2>
