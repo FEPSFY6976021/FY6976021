@@ -42,13 +42,26 @@ body::after {
 
 .natural-image {
     display: block;
-    width: min(36%, 390px);
-    max-width: 100%;
+    width: 380px;
+    max-width: 40%;
     height: auto;
-    margin: 16px auto;
+    margin: 8px 0;
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(8,43,85,.16);
 }
+
+.natural-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.natural-container .section-text {
+    flex: 1;
+    min-width: 0;
+}
+
+    
     
 .site-header { margin:0;
               padding:0 5.5% 18px; 
@@ -239,21 +252,23 @@ button { border:0; border-radius:8px; background:var(--navy); color:#fff; cursor
 
 
     
-<h3 id="Natural">Enviromental factors</h3>
-    <div class="paragraph-with-image">
-        <div id="Natural_InText" class="section-text">    
-            <p>Building a bridge over water also involves natural challenges that are more unpredictable, meaning engineers must prepare their designs to face them. One major factor is the climate and temperature of the location where the bridge is 
-            built. Reinforced concrete is a material that expands when heated and contracts when cooled <a href="#Reference">(Franks N)</a>. 
-                If not accounted for, this can cause severe structural cracks in the foundations and joints of the piers and
-            bridge, which can lead to failure under pressure. A real example of this occurred in China in 2022 <a href="#Reference">(The structural engineer)</a>, when a bridge buckled and collapsed during a
-            heatwave due to the material expanding. Engineers combat this by using methods like expansion joints, which deliberately leave gaps to allow for thermal expansion.</p>
-    
-            <p>Another naturally occurring effect engineers must be mindful of is mechanical resonance. This happens when an external force, such as wind, pushes the bridge in a steady rhythm, causing it to sway more and more. This is a larger issue for bridges over wide bodies of water, as
-                longer coastal bridges flex more easily and the unobstructed, steady winds create stronger gusts. An example of this was the Tacoma Narrows Bridge in Washington,
-            USA, which collapsed due to strong, rhythmic winds <a href="#Reference">(Poddaeva O)</a>. To prevent this from happening again, engineers
-            use aerodynamic designs. These shapes break up the airflow, putting less force on the structure and reducing the sway of the bridge.</p>
-        </div>
-    <img class="scour-image" src="image2.png" alt="Bridge pier standing in flowing water">
+<div class="natural-container">
+
+    <div id="Natural_InText" class="section-text">
+
+        <p>Building a bridge over water also involves natural challenges that are more unpredictable, meaning engineers must prepare their designs to face them. One major factor is the climate and temperature
+            of the location where the bridge is built. Reinforced concrete is a material that expands when heated and contracts when cooled <a href="#Reference">(Franks N)</a>. 
+        If not accounted for, this can cause severe structural cracks in the foundations and joints of the piers and bridge, which can lead to failure under pressure. A real example of this occurred in
+            China in 2022 <a href="#Reference">(The structural engineer)</a>, when a bridge buckled and collapsed during a heatwave due to the material expanding. Engineers combat this by using methods like expansion joints, which deliberately leave gaps to allow for thermal expansion.</p>
+
+        <p>Another naturally occurring effect engineers must be mindful of is mechanical resonance. This happens when an external force, such as wind, pushes the bridge in a steady rhythm, causing it to sway more
+            and more. This is a larger issue for bridges over wide bodies of water, as longer coastal bridges flex more easily and the unobstructed, steady winds create stronger gusts. An example of this was the Tacoma Narrows
+            Bridge in Washington, USA, which collapsed due to strong, rhythmic winds <a href="#Reference">(Poddaeva O)</a>. To prevent this from happening again, engineers use aerodynamic designs. These shapes break up the airflow, putting less force on the structure and reducing the sway of the bridge.</p>
+
+    </div>
+
+    <img class="natural-image" src="image2.png" alt="Environmental bridge structure">
+
 </div>
 
 <video src="freecompress-website video.mp4" width="800" height="450" controls>
